@@ -1,0 +1,69 @@
+# Built artifacts
+**/build/
+**/.gradle/
+**/captures/
+**/out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local config / secrets
+local.properties
+*.jks
+*.keystore
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# OS / editors
+*.swp
+*~
+.vscode/
+.fleet/
+.zcode/
+
+# Nested third-party clone (use Maven dependency instead)
+# Keep folder on disk for reference if present; do not publish as part of this app.
+miuix/
+
+# Logs
+*.log
+nul
+
+# HarmonyOS / Hvigor
+harmony/.hvigor/
+harmony/.preview/
+harmony/oh_modules/
+harmony/*/oh_modules/
+harmony/local.properties
+*.hap
+harmony/**/*.app
+*.hsp
+*.har
+*.p12
+*.cer
+*.csr
+*.p7b
+
+# Windows / .NET
+windows/**/bin/
+windows/**/obj/
+windows/publish/
+windows/dist/
+windows/*.user
+windows/.vs/
+windows/.claude/
+windows/*.binlog
+windows/*.zip
+windows/LiveTranslate-Setup-x64*.exe
+windows/LiveTranslate-win-x64/
